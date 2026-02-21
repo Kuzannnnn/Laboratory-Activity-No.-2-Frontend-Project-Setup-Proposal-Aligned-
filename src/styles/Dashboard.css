@@ -1,0 +1,66 @@
+/* Dashboard Container Layout */
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: #000; /* Sidebar dark */
+}
+
+/* Sidebar Section */
+.sidebar {
+    width: 280px;
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+/* Main rounded Monitoring Panel */
+.main-panel {
+    flex: 1; /* Spans center space */
+    background-color: #fff;
+    margin: 15px; /* Floating rounded card effect */
+    border-radius: 40px;
+    padding: 40px;
+    overflow-y: auto;
+    color: #333; /* Dark text suited for dashboard */
+}
+
+/* Right Status Panel */
+.status-panel {
+    width: 320px;
+    background-color: #f8faff;
+    padding: 40px 24px;
+    border-left: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #333;
+}
+
+/* Occupancy Gauge Visual */
+.occupancy-gauge {
+    width: 240px;
+    height: 120px;
+    background: #eee;
+    border-radius: 120px 120px 0 0;
+    border: 15px solid #4CAF50; /* Green */
+    border-bottom: none;
+    margin: 20px auto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+/* Environment Widgets */
+.env-widget {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+    color: #fff;
+}
+.env-widget.navy { background: #151833; }
+.env-widget.black { background: #111111; }
